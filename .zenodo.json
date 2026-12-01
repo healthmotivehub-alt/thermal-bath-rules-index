@@ -1,0 +1,14 @@
+{
+  "title": "Thermal Bath Rules Index 2027",
+  "upload_type": "dataset",
+  "description": "Published rules at 44 thermal baths, saunas, lagoons, onsen and hammams in 11 countries: what you wear, the minimum age, whether you need to book and the adult entry price. Every row links to the venue's or operator's own published rules and carries the date it was checked. Current version: https://healthmotivehub.com/thermal-bath-rules-index-2027/",
+  "creators": [{"name": "HealthMotiveHub"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "2027.1",
+  "keywords": ["thermal baths", "sauna", "onsen", "hammam", "travel", "wellness", "minimum age"],
+  "related_identifiers": [
+    {"identifier": "https://healthmotivehub.com/thermal-bath-rules-index-2027/", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://huggingface.co/datasets/healthmotivehub/thermal-bath-rules-index", "relation": "isIdenticalTo", "scheme": "url"}
+  ]
+}
